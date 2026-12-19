@@ -1,0 +1,11 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+// Fabric Loom adds its own project repositories. Avoid FAIL_ON_PROJECT_REPOS here,
+// which prevents Loom from configuring the repositories required for Minecraft/Fabric.
+rootProject.name = 'PulseVisuals-Extended'

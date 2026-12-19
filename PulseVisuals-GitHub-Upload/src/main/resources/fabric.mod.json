@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisuals",
+  "version": "${version}",
+  "name": "PulseVisuals Extended",
+  "description": "Client-side visual customization framework. No combat or movement automation.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.pulsevisuals.PulseVisualsClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
